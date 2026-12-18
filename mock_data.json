@@ -1,0 +1,1821 @@
+{
+ "customers": [
+  [
+   "C001",
+   "Delta Fabrication LLC",
+   "USA",
+   "Commercial",
+   "No",
+   0,
+   "big"
+  ],
+  [
+   "C002",
+   "Ozark Packaging Co.",
+   "USA",
+   "Commercial",
+   "No",
+   0,
+   "crossaged"
+  ],
+  [
+   "C003",
+   "Northern Shield Mills Ltd.",
+   "Canada",
+   "Commercial",
+   "Yes",
+   0,
+   "normal"
+  ],
+  [
+   "C004",
+   "Sierra Madre Industrial S.A.",
+   "Mexico",
+   "Commercial",
+   "No",
+   0,
+   "normal"
+  ],
+  [
+   "C005",
+   "Riverbend Logistics LLC",
+   "USA",
+   "Affiliate",
+   "No",
+   0,
+   "normal"
+  ],
+  [
+   "C006",
+   "U.S. Federal Agency (GSA Contract)",
+   "USA",
+   "Government",
+   "No",
+   0,
+   "normal"
+  ],
+  [
+   "C007",
+   "Mid-South Steel Service Inc.",
+   "USA",
+   "Commercial",
+   "No",
+   45000,
+   "normal"
+  ],
+  [
+   "C008",
+   "Crowley Ridge Equipment",
+   "USA",
+   "Commercial",
+   "No",
+   0,
+   "normal"
+  ],
+  [
+   "C009",
+   "Bluff City Machining",
+   "USA",
+   "Commercial",
+   "No",
+   0,
+   "normal"
+  ],
+  [
+   "C010",
+   "Harbor Point Marine Supply",
+   "USA",
+   "Commercial",
+   "No",
+   0,
+   "normal"
+  ],
+  [
+   "C011",
+   "Cypress Bend Construction",
+   "USA",
+   "Commercial",
+   "No",
+   0,
+   "normal"
+  ],
+  [
+   "C012",
+   "Timberline HVAC Services",
+   "USA",
+   "Commercial",
+   "No",
+   0,
+   "normal"
+  ],
+  [
+   "C013",
+   "Prairie State Agri Parts",
+   "USA",
+   "Commercial",
+   "No",
+   0,
+   "normal"
+  ],
+  [
+   "C014",
+   "Ironwood Tool & Die",
+   "USA",
+   "Commercial",
+   "No",
+   0,
+   "normal"
+  ],
+  [
+   "C015",
+   "Granite Peak Electrical",
+   "USA",
+   "Commercial",
+   "No",
+   0,
+   "normal"
+  ],
+  [
+   "C016",
+   "Lakeshore Conveyor Systems",
+   "USA",
+   "Commercial",
+   "No",
+   0,
+   "normal"
+  ],
+  [
+   "C017",
+   "Redline Auto Components",
+   "USA",
+   "Commercial",
+   "No",
+   0,
+   "normal"
+  ],
+  [
+   "C018",
+   "Summit Plastics Group",
+   "USA",
+   "Commercial",
+   "No",
+   0,
+   "normal"
+  ],
+  [
+   "C019",
+   "Copperhead Mining Supply",
+   "USA",
+   "Commercial",
+   "No",
+   0,
+   "normal"
+  ],
+  [
+   "C020",
+   "Westfork Water Systems",
+   "USA",
+   "Commercial",
+   "No",
+   0,
+   "normal"
+  ],
+  [
+   "C021",
+   "Eastgate Distribution",
+   "USA",
+   "Commercial",
+   "No",
+   0,
+   "normal"
+  ],
+  [
+   "C022",
+   "Pinecrest Building Products",
+   "USA",
+   "Commercial",
+   "No",
+   0,
+   "normal"
+  ]
+ ],
+ "invoices": [
+  {
+   "invoice": "INV-10450",
+   "cust": "C001",
+   "date": "2026-10-30",
+   "terms": 30,
+   "amount": 69493.03
+  },
+  {
+   "invoice": "INV-10452",
+   "cust": "C001",
+   "date": "2026-11-26",
+   "terms": 60,
+   "amount": 65601.97
+  },
+  {
+   "invoice": "INV-10453",
+   "cust": "C001",
+   "date": "2026-10-29",
+   "terms": 30,
+   "amount": 26787.83
+  },
+  {
+   "invoice": "INV-10455",
+   "cust": "C001",
+   "date": "2026-10-30",
+   "terms": 60,
+   "amount": 58674.7
+  },
+  {
+   "invoice": "INV-10459",
+   "cust": "C001",
+   "date": "2026-11-11",
+   "terms": 30,
+   "amount": 41691.44
+  },
+  {
+   "invoice": "INV-10461",
+   "cust": "C001",
+   "date": "2026-10-20",
+   "terms": 30,
+   "amount": 41672.28
+  },
+  {
+   "invoice": "INV-10464",
+   "cust": "C001",
+   "date": "2026-11-17",
+   "terms": 30,
+   "amount": 30802.98
+  },
+  {
+   "invoice": "INV-10467",
+   "cust": "C001",
+   "date": "2026-09-07",
+   "terms": 30,
+   "amount": 52565.49
+  },
+  {
+   "invoice": "INV-10471",
+   "cust": "C001",
+   "date": "2026-11-20",
+   "terms": 60,
+   "amount": 74764.28
+  },
+  {
+   "invoice": "INV-10474",
+   "cust": "C001",
+   "date": "2026-10-08",
+   "terms": 30,
+   "amount": 29173.31
+  },
+  {
+   "invoice": "INV-10477",
+   "cust": "C001",
+   "date": "2026-07-08",
+   "terms": 30,
+   "amount": 38967.45
+  },
+  {
+   "invoice": "INV-10481",
+   "cust": "C001",
+   "date": "2026-11-09",
+   "terms": 30,
+   "amount": 75046.63
+  },
+  {
+   "invoice": "INV-10484",
+   "cust": "C001",
+   "date": "2026-11-08",
+   "terms": 30,
+   "amount": 41018.67
+  },
+  {
+   "invoice": "INV-10486",
+   "cust": "C001",
+   "date": "2026-10-23",
+   "terms": 45,
+   "amount": 34804.15
+  },
+  {
+   "invoice": "INV-10489",
+   "cust": "C001",
+   "date": "2026-07-22",
+   "terms": 30,
+   "amount": 66289.72
+  },
+  {
+   "invoice": "INV-10492",
+   "cust": "C001",
+   "date": "2026-09-06",
+   "terms": 30,
+   "amount": 28356.28
+  },
+  {
+   "invoice": "INV-10495",
+   "cust": "C001",
+   "date": "2026-11-27",
+   "terms": 60,
+   "amount": 37658.97
+  },
+  {
+   "invoice": "INV-10498",
+   "cust": "C001",
+   "date": "2026-11-14",
+   "terms": 45,
+   "amount": 48737.91
+  },
+  {
+   "invoice": "INV-10500",
+   "cust": "C001",
+   "date": "2026-11-22",
+   "terms": 60,
+   "amount": 69699.34
+  },
+  {
+   "invoice": "INV-10503",
+   "cust": "C001",
+   "date": "2026-09-17",
+   "terms": 45,
+   "amount": 78869.37
+  },
+  {
+   "invoice": "INV-10506",
+   "cust": "C001",
+   "date": "2026-11-25",
+   "terms": 30,
+   "amount": 55571.58
+  },
+  {
+   "invoice": "INV-10507",
+   "cust": "C001",
+   "date": "2026-09-26",
+   "terms": 45,
+   "amount": 62646.76
+  },
+  {
+   "invoice": "INV-10508",
+   "cust": "C002",
+   "date": "2026-07-09",
+   "terms": 45,
+   "amount": 15158.86
+  },
+  {
+   "invoice": "INV-10511",
+   "cust": "C002",
+   "date": "2026-08-26",
+   "terms": 30,
+   "amount": 22326.8
+  },
+  {
+   "invoice": "INV-10514",
+   "cust": "C002",
+   "date": "2026-07-15",
+   "terms": 45,
+   "amount": 8677.25
+  },
+  {
+   "invoice": "INV-10516",
+   "cust": "C002",
+   "date": "2026-06-30",
+   "terms": 30,
+   "amount": 6077.89
+  },
+  {
+   "invoice": "INV-10518",
+   "cust": "C002",
+   "date": "2026-06-24",
+   "terms": 30,
+   "amount": 27903.07
+  },
+  {
+   "invoice": "INV-10520",
+   "cust": "C002",
+   "date": "2026-11-11",
+   "terms": 30,
+   "amount": 14973.93
+  },
+  {
+   "invoice": "INV-10521",
+   "cust": "C002",
+   "date": "2026-10-13",
+   "terms": 30,
+   "amount": 13779.75
+  },
+  {
+   "invoice": "INV-10522",
+   "cust": "C002",
+   "date": "2026-09-22",
+   "terms": 30,
+   "amount": 14711.54
+  },
+  {
+   "invoice": "INV-10524",
+   "cust": "C003",
+   "date": "2026-11-11",
+   "terms": 30,
+   "amount": 39877.98
+  },
+  {
+   "invoice": "INV-10528",
+   "cust": "C003",
+   "date": "2026-09-06",
+   "terms": 30,
+   "amount": 23308.25
+  },
+  {
+   "invoice": "INV-10530",
+   "cust": "C003",
+   "date": "2026-10-13",
+   "terms": 60,
+   "amount": 8605.08
+  },
+  {
+   "invoice": "INV-10534",
+   "cust": "C003",
+   "date": "2026-07-03",
+   "terms": 30,
+   "amount": 23571.84
+  },
+  {
+   "invoice": "INV-10537",
+   "cust": "C004",
+   "date": "2026-07-21",
+   "terms": 60,
+   "amount": 16936.82
+  },
+  {
+   "invoice": "INV-10541",
+   "cust": "C004",
+   "date": "2026-11-22",
+   "terms": 30,
+   "amount": 4561.04
+  },
+  {
+   "invoice": "INV-10543",
+   "cust": "C004",
+   "date": "2026-10-30",
+   "terms": 30,
+   "amount": 4839.72
+  },
+  {
+   "invoice": "INV-10545",
+   "cust": "C004",
+   "date": "2026-11-28",
+   "terms": 30,
+   "amount": 36385.42
+  },
+  {
+   "invoice": "INV-10547",
+   "cust": "C004",
+   "date": "2026-11-14",
+   "terms": 30,
+   "amount": 10569.47
+  },
+  {
+   "invoice": "INV-10551",
+   "cust": "C004",
+   "date": "2026-11-14",
+   "terms": 30,
+   "amount": 34299.88
+  },
+  {
+   "invoice": "INV-10552",
+   "cust": "C004",
+   "date": "2026-11-16",
+   "terms": 45,
+   "amount": 16171.9
+  },
+  {
+   "invoice": "INV-10556",
+   "cust": "C005",
+   "date": "2026-09-09",
+   "terms": 30,
+   "amount": 28138.22
+  },
+  {
+   "invoice": "INV-10557",
+   "cust": "C005",
+   "date": "2026-11-19",
+   "terms": 30,
+   "amount": 34023.7
+  },
+  {
+   "invoice": "INV-10559",
+   "cust": "C005",
+   "date": "2026-11-12",
+   "terms": 45,
+   "amount": 19944.54
+  },
+  {
+   "invoice": "INV-10561",
+   "cust": "C005",
+   "date": "2026-11-22",
+   "terms": 30,
+   "amount": 36979.44
+  },
+  {
+   "invoice": "INV-10565",
+   "cust": "C005",
+   "date": "2026-09-03",
+   "terms": 30,
+   "amount": 24013.01
+  },
+  {
+   "invoice": "INV-10566",
+   "cust": "C005",
+   "date": "2026-07-03",
+   "terms": 30,
+   "amount": 32142.62
+  },
+  {
+   "invoice": "INV-10568",
+   "cust": "C005",
+   "date": "2026-11-14",
+   "terms": 45,
+   "amount": 10549.89
+  },
+  {
+   "invoice": "INV-10569",
+   "cust": "C005",
+   "date": "2026-11-29",
+   "terms": 30,
+   "amount": 41412.35
+  },
+  {
+   "invoice": "INV-10573",
+   "cust": "C005",
+   "date": "2026-11-07",
+   "terms": 60,
+   "amount": 40292.71
+  },
+  {
+   "invoice": "INV-10577",
+   "cust": "C005",
+   "date": "2026-11-20",
+   "terms": 30,
+   "amount": 10708.04
+  },
+  {
+   "invoice": "INV-10578",
+   "cust": "C006",
+   "date": "2026-11-28",
+   "terms": 60,
+   "amount": 25367.1
+  },
+  {
+   "invoice": "INV-10580",
+   "cust": "C006",
+   "date": "2026-11-13",
+   "terms": 30,
+   "amount": 5204.46
+  },
+  {
+   "invoice": "INV-10581",
+   "cust": "C006",
+   "date": "2026-10-09",
+   "terms": 45,
+   "amount": 36472.77
+  },
+  {
+   "invoice": "INV-10582",
+   "cust": "C006",
+   "date": "2026-07-26",
+   "terms": 60,
+   "amount": 11848.61
+  },
+  {
+   "invoice": "INV-10583",
+   "cust": "C006",
+   "date": "2026-10-17",
+   "terms": 60,
+   "amount": 28294.93
+  },
+  {
+   "invoice": "INV-10586",
+   "cust": "C006",
+   "date": "2026-08-18",
+   "terms": 30,
+   "amount": 28789.04
+  },
+  {
+   "invoice": "INV-10588",
+   "cust": "C006",
+   "date": "2026-11-25",
+   "terms": 30,
+   "amount": 28867.61
+  },
+  {
+   "invoice": "INV-10592",
+   "cust": "C006",
+   "date": "2026-11-05",
+   "terms": 30,
+   "amount": 39429.37
+  },
+  {
+   "invoice": "INV-10596",
+   "cust": "C006",
+   "date": "2026-10-12",
+   "terms": 30,
+   "amount": 41843.86
+  },
+  {
+   "invoice": "INV-10598",
+   "cust": "C007",
+   "date": "2026-10-31",
+   "terms": 30,
+   "amount": 15960.35
+  },
+  {
+   "invoice": "INV-10600",
+   "cust": "C007",
+   "date": "2026-11-24",
+   "terms": 60,
+   "amount": 19527.38
+  },
+  {
+   "invoice": "INV-10603",
+   "cust": "C007",
+   "date": "2026-10-05",
+   "terms": 30,
+   "amount": 28159.05
+  },
+  {
+   "invoice": "INV-10606",
+   "cust": "C007",
+   "date": "2026-08-25",
+   "terms": 30,
+   "amount": 39557.2
+  },
+  {
+   "invoice": "INV-10609",
+   "cust": "C007",
+   "date": "2026-11-26",
+   "terms": 30,
+   "amount": 31696.67
+  },
+  {
+   "invoice": "INV-10612",
+   "cust": "C007",
+   "date": "2026-11-23",
+   "terms": 30,
+   "amount": 30704.49
+  },
+  {
+   "invoice": "INV-10615",
+   "cust": "C007",
+   "date": "2026-10-22",
+   "terms": 30,
+   "amount": 38213.46
+  },
+  {
+   "invoice": "INV-10616",
+   "cust": "C007",
+   "date": "2026-10-04",
+   "terms": 30,
+   "amount": 13067.21
+  },
+  {
+   "invoice": "INV-10619",
+   "cust": "C008",
+   "date": "2026-11-21",
+   "terms": 45,
+   "amount": 8463.28
+  },
+  {
+   "invoice": "INV-10623",
+   "cust": "C008",
+   "date": "2026-10-27",
+   "terms": 30,
+   "amount": 5009.75
+  },
+  {
+   "invoice": "INV-10624",
+   "cust": "C008",
+   "date": "2026-09-12",
+   "terms": 45,
+   "amount": 24101.0
+  },
+  {
+   "invoice": "INV-10626",
+   "cust": "C008",
+   "date": "2026-11-18",
+   "terms": 30,
+   "amount": 37959.26
+  },
+  {
+   "invoice": "INV-10629",
+   "cust": "C008",
+   "date": "2026-11-22",
+   "terms": 30,
+   "amount": 28677.34
+  },
+  {
+   "invoice": "INV-10633",
+   "cust": "C008",
+   "date": "2026-07-15",
+   "terms": 30,
+   "amount": 8182.13
+  },
+  {
+   "invoice": "INV-10635",
+   "cust": "C008",
+   "date": "2026-07-11",
+   "terms": 45,
+   "amount": 9082.09
+  },
+  {
+   "invoice": "INV-10636",
+   "cust": "C008",
+   "date": "2026-10-31",
+   "terms": 45,
+   "amount": 15287.42
+  },
+  {
+   "invoice": "INV-10638",
+   "cust": "C008",
+   "date": "2026-11-04",
+   "terms": 45,
+   "amount": 30051.13
+  },
+  {
+   "invoice": "INV-10639",
+   "cust": "C008",
+   "date": "2026-09-23",
+   "terms": 45,
+   "amount": 9982.91
+  },
+  {
+   "invoice": "INV-10642",
+   "cust": "C009",
+   "date": "2026-09-03",
+   "terms": 30,
+   "amount": 11103.82
+  },
+  {
+   "invoice": "INV-10644",
+   "cust": "C009",
+   "date": "2026-11-21",
+   "terms": 30,
+   "amount": 36574.12
+  },
+  {
+   "invoice": "INV-10647",
+   "cust": "C009",
+   "date": "2026-10-18",
+   "terms": 60,
+   "amount": 29180.72
+  },
+  {
+   "invoice": "INV-10650",
+   "cust": "C009",
+   "date": "2026-08-24",
+   "terms": 30,
+   "amount": 37081.54
+  },
+  {
+   "invoice": "INV-10652",
+   "cust": "C009",
+   "date": "2026-10-22",
+   "terms": 60,
+   "amount": 3530.29
+  },
+  {
+   "invoice": "INV-10656",
+   "cust": "C009",
+   "date": "2026-11-04",
+   "terms": 60,
+   "amount": 14547.09
+  },
+  {
+   "invoice": "INV-10657",
+   "cust": "C010",
+   "date": "2026-09-24",
+   "terms": 45,
+   "amount": 12188.9
+  },
+  {
+   "invoice": "INV-10658",
+   "cust": "C010",
+   "date": "2026-10-05",
+   "terms": 30,
+   "amount": 23538.08
+  },
+  {
+   "invoice": "INV-10661",
+   "cust": "C010",
+   "date": "2026-11-08",
+   "terms": 60,
+   "amount": 38830.83
+  },
+  {
+   "invoice": "INV-10664",
+   "cust": "C010",
+   "date": "2026-10-27",
+   "terms": 30,
+   "amount": 30790.17
+  },
+  {
+   "invoice": "INV-10667",
+   "cust": "C010",
+   "date": "2026-10-20",
+   "terms": 30,
+   "amount": 18096.02
+  },
+  {
+   "invoice": "INV-10669",
+   "cust": "C010",
+   "date": "2026-11-08",
+   "terms": 30,
+   "amount": 39614.55
+  },
+  {
+   "invoice": "INV-10672",
+   "cust": "C010",
+   "date": "2026-11-03",
+   "terms": 30,
+   "amount": 2016.24
+  },
+  {
+   "invoice": "INV-10674",
+   "cust": "C011",
+   "date": "2026-09-11",
+   "terms": 45,
+   "amount": 28188.22
+  },
+  {
+   "invoice": "INV-10678",
+   "cust": "C011",
+   "date": "2026-11-23",
+   "terms": 30,
+   "amount": 22446.96
+  },
+  {
+   "invoice": "INV-10679",
+   "cust": "C011",
+   "date": "2026-11-08",
+   "terms": 30,
+   "amount": 27317.63
+  },
+  {
+   "invoice": "INV-10680",
+   "cust": "C011",
+   "date": "2026-09-06",
+   "terms": 30,
+   "amount": 11394.74
+  },
+  {
+   "invoice": "INV-10682",
+   "cust": "C011",
+   "date": "2026-09-26",
+   "terms": 30,
+   "amount": 2977.02
+  },
+  {
+   "invoice": "INV-10686",
+   "cust": "C011",
+   "date": "2026-10-06",
+   "terms": 45,
+   "amount": 4913.13
+  },
+  {
+   "invoice": "INV-10688",
+   "cust": "C011",
+   "date": "2026-10-18",
+   "terms": 30,
+   "amount": 21775.09
+  },
+  {
+   "invoice": "INV-10690",
+   "cust": "C012",
+   "date": "2026-10-02",
+   "terms": 30,
+   "amount": 32038.58
+  },
+  {
+   "invoice": "INV-10694",
+   "cust": "C012",
+   "date": "2026-11-04",
+   "terms": 60,
+   "amount": 40318.64
+  },
+  {
+   "invoice": "INV-10698",
+   "cust": "C012",
+   "date": "2026-11-22",
+   "terms": 30,
+   "amount": 38698.8
+  },
+  {
+   "invoice": "INV-10702",
+   "cust": "C012",
+   "date": "2026-11-15",
+   "terms": 60,
+   "amount": 28703.11
+  },
+  {
+   "invoice": "INV-10705",
+   "cust": "C012",
+   "date": "2026-07-05",
+   "terms": 60,
+   "amount": 19702.94
+  },
+  {
+   "invoice": "INV-10709",
+   "cust": "C012",
+   "date": "2026-09-13",
+   "terms": 30,
+   "amount": 19836.54
+  },
+  {
+   "invoice": "INV-10713",
+   "cust": "C012",
+   "date": "2026-10-06",
+   "terms": 30,
+   "amount": 11889.59
+  },
+  {
+   "invoice": "INV-10717",
+   "cust": "C012",
+   "date": "2026-10-22",
+   "terms": 30,
+   "amount": 19594.9
+  },
+  {
+   "invoice": "INV-10719",
+   "cust": "C012",
+   "date": "2026-11-19",
+   "terms": 30,
+   "amount": 37721.07
+  },
+  {
+   "invoice": "INV-10721",
+   "cust": "C013",
+   "date": "2026-11-07",
+   "terms": 30,
+   "amount": 8112.21
+  },
+  {
+   "invoice": "INV-10722",
+   "cust": "C013",
+   "date": "2026-11-19",
+   "terms": 45,
+   "amount": 23704.45
+  },
+  {
+   "invoice": "INV-10723",
+   "cust": "C013",
+   "date": "2026-11-16",
+   "terms": 60,
+   "amount": 17579.07
+  },
+  {
+   "invoice": "INV-10724",
+   "cust": "C013",
+   "date": "2026-09-06",
+   "terms": 45,
+   "amount": 25027.61
+  },
+  {
+   "invoice": "INV-10725",
+   "cust": "C013",
+   "date": "2026-08-12",
+   "terms": 45,
+   "amount": 32139.01
+  },
+  {
+   "invoice": "INV-10727",
+   "cust": "C014",
+   "date": "2026-11-16",
+   "terms": 45,
+   "amount": 21425.68
+  },
+  {
+   "invoice": "INV-10730",
+   "cust": "C014",
+   "date": "2026-10-05",
+   "terms": 30,
+   "amount": 18172.67
+  },
+  {
+   "invoice": "INV-10734",
+   "cust": "C014",
+   "date": "2026-07-23",
+   "terms": 45,
+   "amount": 23364.95
+  },
+  {
+   "invoice": "INV-10735",
+   "cust": "C014",
+   "date": "2026-11-16",
+   "terms": 45,
+   "amount": 7427.98
+  },
+  {
+   "invoice": "INV-10737",
+   "cust": "C014",
+   "date": "2026-11-17",
+   "terms": 45,
+   "amount": 15094.11
+  },
+  {
+   "invoice": "INV-10740",
+   "cust": "C014",
+   "date": "2026-11-01",
+   "terms": 45,
+   "amount": 17165.05
+  },
+  {
+   "invoice": "INV-10743",
+   "cust": "C014",
+   "date": "2026-09-15",
+   "terms": 60,
+   "amount": 2775.33
+  },
+  {
+   "invoice": "INV-10744",
+   "cust": "C015",
+   "date": "2026-11-27",
+   "terms": 30,
+   "amount": 33249.32
+  },
+  {
+   "invoice": "INV-10745",
+   "cust": "C015",
+   "date": "2026-08-19",
+   "terms": 60,
+   "amount": 35569.15
+  },
+  {
+   "invoice": "INV-10747",
+   "cust": "C015",
+   "date": "2026-11-14",
+   "terms": 60,
+   "amount": 28778.35
+  },
+  {
+   "invoice": "INV-10749",
+   "cust": "C015",
+   "date": "2026-10-22",
+   "terms": 30,
+   "amount": 32675.92
+  },
+  {
+   "invoice": "INV-10750",
+   "cust": "C015",
+   "date": "2026-09-25",
+   "terms": 30,
+   "amount": 40588.83
+  },
+  {
+   "invoice": "INV-10751",
+   "cust": "C015",
+   "date": "2026-07-26",
+   "terms": 45,
+   "amount": 29093.89
+  },
+  {
+   "invoice": "INV-10755",
+   "cust": "C016",
+   "date": "2026-11-11",
+   "terms": 30,
+   "amount": 29624.58
+  },
+  {
+   "invoice": "INV-10756",
+   "cust": "C016",
+   "date": "2026-10-21",
+   "terms": 60,
+   "amount": 36011.73
+  },
+  {
+   "invoice": "INV-10757",
+   "cust": "C016",
+   "date": "2026-09-12",
+   "terms": 30,
+   "amount": 33305.41
+  },
+  {
+   "invoice": "INV-10761",
+   "cust": "C016",
+   "date": "2026-10-28",
+   "terms": 30,
+   "amount": 22238.43
+  },
+  {
+   "invoice": "INV-10762",
+   "cust": "C016",
+   "date": "2026-09-04",
+   "terms": 45,
+   "amount": 21608.07
+  },
+  {
+   "invoice": "INV-10765",
+   "cust": "C016",
+   "date": "2026-10-04",
+   "terms": 30,
+   "amount": 20389.57
+  },
+  {
+   "invoice": "INV-10769",
+   "cust": "C016",
+   "date": "2026-11-13",
+   "terms": 30,
+   "amount": 40618.95
+  },
+  {
+   "invoice": "INV-10773",
+   "cust": "C016",
+   "date": "2026-10-04",
+   "terms": 30,
+   "amount": 31241.05
+  },
+  {
+   "invoice": "INV-10776",
+   "cust": "C016",
+   "date": "2026-09-04",
+   "terms": 30,
+   "amount": 39384.88
+  },
+  {
+   "invoice": "INV-10780",
+   "cust": "C017",
+   "date": "2026-09-12",
+   "terms": 45,
+   "amount": 26413.27
+  },
+  {
+   "invoice": "INV-10783",
+   "cust": "C017",
+   "date": "2026-11-02",
+   "terms": 45,
+   "amount": 15000.57
+  },
+  {
+   "invoice": "INV-10785",
+   "cust": "C017",
+   "date": "2026-11-21",
+   "terms": 60,
+   "amount": 15613.55
+  },
+  {
+   "invoice": "INV-10788",
+   "cust": "C017",
+   "date": "2026-10-14",
+   "terms": 30,
+   "amount": 39922.5
+  },
+  {
+   "invoice": "INV-10790",
+   "cust": "C017",
+   "date": "2026-09-15",
+   "terms": 30,
+   "amount": 24207.05
+  },
+  {
+   "invoice": "INV-10794",
+   "cust": "C018",
+   "date": "2026-10-16",
+   "terms": 30,
+   "amount": 33717.31
+  },
+  {
+   "invoice": "INV-10797",
+   "cust": "C018",
+   "date": "2026-11-07",
+   "terms": 60,
+   "amount": 11732.21
+  },
+  {
+   "invoice": "INV-10800",
+   "cust": "C018",
+   "date": "2026-10-14",
+   "terms": 60,
+   "amount": 15750.3
+  },
+  {
+   "invoice": "INV-10803",
+   "cust": "C018",
+   "date": "2026-11-15",
+   "terms": 30,
+   "amount": 12836.66
+  },
+  {
+   "invoice": "INV-10805",
+   "cust": "C018",
+   "date": "2026-11-23",
+   "terms": 60,
+   "amount": 14621.92
+  },
+  {
+   "invoice": "INV-10807",
+   "cust": "C018",
+   "date": "2026-11-06",
+   "terms": 60,
+   "amount": 21367.94
+  },
+  {
+   "invoice": "INV-10810",
+   "cust": "C018",
+   "date": "2026-07-09",
+   "terms": 30,
+   "amount": 9764.7
+  },
+  {
+   "invoice": "INV-10813",
+   "cust": "C018",
+   "date": "2026-11-29",
+   "terms": 30,
+   "amount": 30320.74
+  },
+  {
+   "invoice": "INV-10816",
+   "cust": "C018",
+   "date": "2026-11-28",
+   "terms": 30,
+   "amount": 24134.36
+  },
+  {
+   "invoice": "INV-10820",
+   "cust": "C019",
+   "date": "2026-09-12",
+   "terms": 45,
+   "amount": 13373.57
+  },
+  {
+   "invoice": "INV-10824",
+   "cust": "C019",
+   "date": "2026-11-28",
+   "terms": 45,
+   "amount": 12099.14
+  },
+  {
+   "invoice": "INV-10825",
+   "cust": "C019",
+   "date": "2026-09-18",
+   "terms": 60,
+   "amount": 21669.86
+  },
+  {
+   "invoice": "INV-10826",
+   "cust": "C019",
+   "date": "2026-11-04",
+   "terms": 30,
+   "amount": 24513.58
+  },
+  {
+   "invoice": "INV-10827",
+   "cust": "C020",
+   "date": "2026-11-05",
+   "terms": 60,
+   "amount": 18646.96
+  },
+  {
+   "invoice": "INV-10829",
+   "cust": "C020",
+   "date": "2026-09-18",
+   "terms": 45,
+   "amount": 20020.58
+  },
+  {
+   "invoice": "INV-10832",
+   "cust": "C020",
+   "date": "2026-09-17",
+   "terms": 60,
+   "amount": 14215.21
+  },
+  {
+   "invoice": "INV-10833",
+   "cust": "C020",
+   "date": "2026-10-07",
+   "terms": 30,
+   "amount": 5969.34
+  },
+  {
+   "invoice": "INV-10835",
+   "cust": "C020",
+   "date": "2026-11-27",
+   "terms": 30,
+   "amount": 8282.28
+  },
+  {
+   "invoice": "INV-10836",
+   "cust": "C021",
+   "date": "2026-11-15",
+   "terms": 45,
+   "amount": 29574.85
+  },
+  {
+   "invoice": "INV-10839",
+   "cust": "C021",
+   "date": "2026-11-20",
+   "terms": 45,
+   "amount": 30278.23
+  },
+  {
+   "invoice": "INV-10840",
+   "cust": "C021",
+   "date": "2026-10-01",
+   "terms": 60,
+   "amount": 12582.19
+  },
+  {
+   "invoice": "INV-10842",
+   "cust": "C021",
+   "date": "2026-11-12",
+   "terms": 30,
+   "amount": 10992.38
+  },
+  {
+   "invoice": "INV-10845",
+   "cust": "C021",
+   "date": "2026-09-28",
+   "terms": 30,
+   "amount": 4385.52
+  },
+  {
+   "invoice": "INV-10848",
+   "cust": "C022",
+   "date": "2026-11-07",
+   "terms": 45,
+   "amount": 14163.65
+  },
+  {
+   "invoice": "INV-10851",
+   "cust": "C022",
+   "date": "2026-10-15",
+   "terms": 60,
+   "amount": 19510.35
+  },
+  {
+   "invoice": "INV-10852",
+   "cust": "C022",
+   "date": "2026-09-07",
+   "terms": 30,
+   "amount": 14892.86
+  },
+  {
+   "invoice": "INV-10853",
+   "cust": "C022",
+   "date": "2026-11-08",
+   "terms": 60,
+   "amount": 35438.34
+  },
+  {
+   "invoice": "INV-10854",
+   "cust": "C022",
+   "date": "2026-07-19",
+   "terms": 60,
+   "amount": 34856.85
+  },
+  {
+   "invoice": "INV-10855",
+   "cust": "C022",
+   "date": "2026-09-25",
+   "terms": 45,
+   "amount": 20820.03
+  },
+  {
+   "invoice": "INV-10858",
+   "cust": "C022",
+   "date": "2026-11-11",
+   "terms": 45,
+   "amount": 19435.4
+  }
+ ],
+ "inventory": [
+  {
+   "sku": "SKU-3001",
+   "desc": "Hot-rolled steel bar 1in",
+   "cat": "Raw Materials",
+   "loc": "Main Warehouse",
+   "qty": 245,
+   "cost": 114.17,
+   "last_move": "2026-11-03"
+  },
+  {
+   "sku": "SKU-3002",
+   "desc": "Cold-rolled sheet 16ga",
+   "cat": "Raw Materials",
+   "loc": "Main Warehouse",
+   "qty": 173,
+   "cost": 132.32,
+   "last_move": "2026-06-13"
+  },
+  {
+   "sku": "SKU-3003",
+   "desc": "Aluminum plate 6061",
+   "cat": "Raw Materials",
+   "loc": "Main Warehouse",
+   "qty": 394,
+   "cost": 171.78,
+   "last_move": "2026-09-10"
+  },
+  {
+   "sku": "SKU-3004",
+   "desc": "Stainless tube 2in",
+   "cat": "Raw Materials",
+   "loc": "Main Warehouse",
+   "qty": 170,
+   "cost": 48.04,
+   "last_move": "2026-07-21"
+  },
+  {
+   "sku": "SKU-3005",
+   "desc": "Hex bolts grade 8 (box)",
+   "cat": "Raw Materials",
+   "loc": "In-Transit",
+   "qty": 341,
+   "cost": 262.77,
+   "last_move": "2026-11-16"
+  },
+  {
+   "sku": "SKU-3006",
+   "desc": "Bearing assemblies",
+   "cat": "Raw Materials",
+   "loc": "3PL Warehouse - Memphis",
+   "qty": 270,
+   "cost": 118.11,
+   "last_move": "2026-06-22"
+  },
+  {
+   "sku": "SKU-3007",
+   "desc": "Hydraulic hose 1/2in",
+   "cat": "Raw Materials",
+   "loc": "Main Warehouse",
+   "qty": 394,
+   "cost": 29.71,
+   "last_move": "2026-10-27"
+  },
+  {
+   "sku": "SKU-3008",
+   "desc": "Welding wire ER70S-6",
+   "cat": "Raw Materials",
+   "loc": "Consignment (customer site)",
+   "qty": 229,
+   "cost": 266.04,
+   "last_move": "2026-11-22"
+  },
+  {
+   "sku": "SKU-3009",
+   "desc": "Powder coat - black",
+   "cat": "Raw Materials",
+   "loc": "3PL Warehouse - Memphis",
+   "qty": 127,
+   "cost": 217.29,
+   "last_move": "2026-11-26"
+  },
+  {
+   "sku": "SKU-3010",
+   "desc": "Copper wire 12 AWG",
+   "cat": "Raw Materials",
+   "loc": "3PL Warehouse - Memphis",
+   "qty": 213,
+   "cost": 41.56,
+   "last_move": "2026-10-31"
+  },
+  {
+   "sku": "SKU-3011",
+   "desc": "Rubber gasket stock",
+   "cat": "Raw Materials",
+   "loc": "3PL Warehouse - Memphis",
+   "qty": 65,
+   "cost": 199.6,
+   "last_move": "2026-09-16"
+  },
+  {
+   "sku": "SKU-3012",
+   "desc": "Fastener kit assorted",
+   "cat": "Raw Materials",
+   "loc": "Main Warehouse",
+   "qty": 366,
+   "cost": 92.93,
+   "last_move": "2026-08-01"
+  },
+  {
+   "sku": "SKU-3013",
+   "desc": "Steel angle 2x2",
+   "cat": "Raw Materials",
+   "loc": "3PL Warehouse - Memphis",
+   "qty": 238,
+   "cost": 172.11,
+   "last_move": "2026-06-29"
+  },
+  {
+   "sku": "SKU-3014",
+   "desc": "Galvanized pipe 3in",
+   "cat": "Raw Materials",
+   "loc": "Main Warehouse",
+   "qty": 387,
+   "cost": 265.61,
+   "last_move": "2026-09-20"
+  },
+  {
+   "sku": "SKU-3015",
+   "desc": "Motor mounts",
+   "cat": "Raw Materials",
+   "loc": "Main Warehouse",
+   "qty": 179,
+   "cost": 281.26,
+   "last_move": "2026-11-29"
+  },
+  {
+   "sku": "SKU-3016",
+   "desc": "Drive chain #60",
+   "cat": "Raw Materials",
+   "loc": "3PL Warehouse - Memphis",
+   "qty": 376,
+   "cost": 100.09,
+   "last_move": "2026-06-14"
+  },
+  {
+   "sku": "SKU-3017",
+   "desc": "Polyurethane sheet",
+   "cat": "Raw Materials",
+   "loc": "3PL Warehouse - Memphis",
+   "qty": 81,
+   "cost": 142.27,
+   "last_move": "2026-09-05"
+  },
+  {
+   "sku": "SKU-3018",
+   "desc": "Paint primer gray",
+   "cat": "Raw Materials",
+   "loc": "Main Warehouse",
+   "qty": 395,
+   "cost": 169.88,
+   "last_move": "2026-09-08"
+  },
+  {
+   "sku": "SKU-3019",
+   "desc": "Sprockets 40T",
+   "cat": "Raw Materials",
+   "loc": "Main Warehouse",
+   "qty": 362,
+   "cost": 83.06,
+   "last_move": "2026-08-16"
+  },
+  {
+   "sku": "SKU-3020",
+   "desc": "Shaft collars",
+   "cat": "Raw Materials",
+   "loc": "Main Warehouse",
+   "qty": 167,
+   "cost": 227.24,
+   "last_move": "2026-08-24"
+  },
+  {
+   "sku": "SKU-3021",
+   "desc": "Conveyor frame - welded",
+   "cat": "Work in Process",
+   "loc": "3PL Warehouse - Memphis",
+   "qty": 44,
+   "cost": 3411.1,
+   "last_move": "2026-10-22"
+  },
+  {
+   "sku": "SKU-3022",
+   "desc": "Gearbox housing - machined",
+   "cat": "Work in Process",
+   "loc": "Main Warehouse",
+   "qty": 4,
+   "cost": 879.74,
+   "last_move": "2026-09-06"
+  },
+  {
+   "sku": "SKU-3023",
+   "desc": "Control panel - partial",
+   "cat": "Work in Process",
+   "loc": "Main Warehouse",
+   "qty": 57,
+   "cost": 3611.15,
+   "last_move": "2026-01-18"
+  },
+  {
+   "sku": "SKU-3024",
+   "desc": "Trailer chassis - fab",
+   "cat": "Work in Process",
+   "loc": "Main Warehouse",
+   "qty": 48,
+   "cost": 947.79,
+   "last_move": "2026-10-21"
+  },
+  {
+   "sku": "SKU-3025",
+   "desc": "Pump assembly - in test",
+   "cat": "Work in Process",
+   "loc": "Main Warehouse",
+   "qty": 32,
+   "cost": 3369.8,
+   "last_move": "2026-06-23"
+  },
+  {
+   "sku": "SKU-3026",
+   "desc": "Bracket set - painted pending",
+   "cat": "Work in Process",
+   "loc": "Main Warehouse",
+   "qty": 43,
+   "cost": 705.2,
+   "last_move": "2026-07-16"
+  },
+  {
+   "sku": "SKU-3027",
+   "desc": "Hopper weldment",
+   "cat": "Work in Process",
+   "loc": "3PL Warehouse - Memphis",
+   "qty": 22,
+   "cost": 2781.84,
+   "last_move": "2026-07-28"
+  },
+  {
+   "sku": "SKU-3028",
+   "desc": "Guard rail sections",
+   "cat": "Work in Process",
+   "loc": "Main Warehouse",
+   "qty": 4,
+   "cost": 2746.35,
+   "last_move": "2026-09-17"
+  },
+  {
+   "sku": "SKU-3029",
+   "desc": "Roller conveyor 10ft",
+   "cat": "Finished Goods",
+   "loc": "Main Warehouse",
+   "qty": 49,
+   "cost": 743.44,
+   "last_move": "2026-06-20"
+  },
+  {
+   "sku": "SKU-3030",
+   "desc": "Belt conveyor 20ft",
+   "cat": "Finished Goods",
+   "loc": "Main Warehouse",
+   "qty": 30,
+   "cost": 1032.19,
+   "last_move": "2026-11-22"
+  },
+  {
+   "sku": "SKU-3031",
+   "desc": "Pallet rack upright",
+   "cat": "Finished Goods",
+   "loc": "Main Warehouse",
+   "qty": 22,
+   "cost": 3425.35,
+   "last_move": "2026-08-26"
+  },
+  {
+   "sku": "SKU-3032",
+   "desc": "Hydraulic lift table",
+   "cat": "Finished Goods",
+   "loc": "Main Warehouse",
+   "qty": 11,
+   "cost": 1327.95,
+   "last_move": "2026-10-14"
+  },
+  {
+   "sku": "SKU-3033",
+   "desc": "Dock leveler 6x8",
+   "cat": "Finished Goods",
+   "loc": "Main Warehouse",
+   "qty": 13,
+   "cost": 700.08,
+   "last_move": "2026-06-24"
+  },
+  {
+   "sku": "SKU-3034",
+   "desc": "Industrial cart heavy",
+   "cat": "Finished Goods",
+   "loc": "Main Warehouse",
+   "qty": 33,
+   "cost": 3868.75,
+   "last_move": "2026-08-03"
+  },
+  {
+   "sku": "SKU-3035",
+   "desc": "Steel workbench 72in",
+   "cat": "Finished Goods",
+   "loc": "3PL Warehouse - Memphis",
+   "qty": 31,
+   "cost": 1370.24,
+   "last_move": "2025-10-21"
+  },
+  {
+   "sku": "SKU-3036",
+   "desc": "Safety guard panel",
+   "cat": "Finished Goods",
+   "loc": "3PL Warehouse - Memphis",
+   "qty": 59,
+   "cost": 1493.0,
+   "last_move": "2026-11-11"
+  },
+  {
+   "sku": "SKU-3037",
+   "desc": "Pump skid assembly",
+   "cat": "Finished Goods",
+   "loc": "Main Warehouse",
+   "qty": 24,
+   "cost": 4153.08,
+   "last_move": "2026-08-13"
+  },
+  {
+   "sku": "SKU-3038",
+   "desc": "Motor control panel",
+   "cat": "Finished Goods",
+   "loc": "3PL Warehouse - Memphis",
+   "qty": 31,
+   "cost": 3612.15,
+   "last_move": "2026-08-23"
+  },
+  {
+   "sku": "SKU-3039",
+   "desc": "Agri hitch kit",
+   "cat": "Finished Goods",
+   "loc": "Main Warehouse",
+   "qty": 8,
+   "cost": 1301.38,
+   "last_move": "2026-07-05"
+  },
+  {
+   "sku": "SKU-3040",
+   "desc": "Utility trailer 5x10",
+   "cat": "Finished Goods",
+   "loc": "Main Warehouse",
+   "qty": 46,
+   "cost": 1521.88,
+   "last_move": "2026-06-14"
+  },
+  {
+   "sku": "SKU-3041",
+   "desc": "Storage cabinet steel",
+   "cat": "Finished Goods",
+   "loc": "Consignment (customer site)",
+   "qty": 19,
+   "cost": 430.77,
+   "last_move": "2026-11-17"
+  },
+  {
+   "sku": "SKU-3042",
+   "desc": "Mezzanine stair kit",
+   "cat": "Finished Goods",
+   "loc": "Main Warehouse",
+   "qty": 49,
+   "cost": 2287.56,
+   "last_move": "2026-09-17"
+  },
+  {
+   "sku": "SKU-3043",
+   "desc": "Gantry crane 2-ton",
+   "cat": "Finished Goods",
+   "loc": "Consignment (customer site)",
+   "qty": 40,
+   "cost": 3447.34,
+   "last_move": "2026-10-12"
+  },
+  {
+   "sku": "SKU-3044",
+   "desc": "Wire mesh deck",
+   "cat": "Finished Goods",
+   "loc": "Main Warehouse",
+   "qty": 18,
+   "cost": 2975.5,
+   "last_move": "2026-06-14"
+  },
+  {
+   "sku": "SKU-3045",
+   "desc": "Floor scale 5000lb",
+   "cat": "Finished Goods",
+   "loc": "Main Warehouse",
+   "qty": 42,
+   "cost": 769.22,
+   "last_move": "2026-11-19"
+  },
+  {
+   "sku": "SKU-3046",
+   "desc": "Spill containment pallet",
+   "cat": "Finished Goods",
+   "loc": "Main Warehouse",
+   "qty": 52,
+   "cost": 2075.13,
+   "last_move": "2026-10-27"
+  },
+  {
+   "sku": "SKU-3047",
+   "desc": "Tool crib cage",
+   "cat": "Finished Goods",
+   "loc": "Main Warehouse",
+   "qty": 60,
+   "cost": 1521.42,
+   "last_move": "2026-10-16"
+  },
+  {
+   "sku": "SKU-3048",
+   "desc": "Loading ramp portable",
+   "cat": "Finished Goods",
+   "loc": "3PL Warehouse - Memphis",
+   "qty": 10,
+   "cost": 3388.75,
+   "last_move": "2026-08-28"
+  }
+ ]
+}
