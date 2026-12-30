@@ -90,3 +90,33 @@ Requires Python 3 and openpyxl. Open the file in Excel afterward so the formulas
 ## Tools
 
 Excel (SUMIFS, INDEX/MATCH, nested IF, MIN/MAX, conditional formatting, data validation), Python (openpyxl) for generating the mock data.
+
+## Independent scenario and reconciliation check
+
+The Excel workbook remains the primary certificate. The standard-library Python
+calculator independently evaluates its documented eligibility order and single-pass
+concentration rule against the same synthetic source, using decimal arithmetic.
+It does not alter the workbook.
+
+```bash
+python scenario.py
+python scenario.py --loan 3200000
+python scenario.py --concentration 0.35
+python -m unittest discover -s tests -v
+```
+
+At the default terms, the independently calculated borrowing base is $3,280,471.53675
+and excess availability is $130,471.53675 (displayed to the nearest dollar in the
+certificate). Increasing the outstanding loan to $3.2M gives an overadvance of
+$69,528.46. All figures are fictional scenario results.
+
+For reconciliation, supply an external JSON file with positive balances keyed
+`ar`, `inventory` and `revolver` via `--gl path/to/gl.json`; missing GL is
+reported as null (unverified), not silently marked reconciled. The regression
+tests use the fixed mock GL balances shown in the certificate.
+
+The Python scenarios do not recalculate Excel cells or confirm lender compliance.
+The existing workbook's fixed 90-day display buckets and configurable eligibility
+cutoff should be reviewed when changing that cutoff; the independent calculator
+uses the actual chosen cutoff consistently. The Excel worksheet should also be
+reconciled after changing source data or loan inputs.
